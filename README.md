@@ -13,7 +13,17 @@ pertanto, nelle segnalazioni non devono quindi essere inserite informazioni rise
 
 Qualora fosse necessario trasmettere informazioni riservate, dovranno essere utilizzati canali alternativi, previamente concordati con ANAC.
 
-## 15/12/2026 - Chiusura disservizio TeD
+## 15/12/2026 - Disservizi annunciati dal TeD sulle API di test e produzione
+Si riportano di seguito gli avvisi ricevuti dal TeD alle ore 17.23 di oggi, 15 dicembre<br>
+We would like to inform you that a maintenance is scheduled for TED Developer portal in the <b>Production environment</b> on <b>Thursday, 17 December 2026, from 07:00 to 09:00 CET</b>.
+As a result of this maintenance, the TED API in Production may experience brief service disruptions during this period. Please inform your users accordingly.
+We apologise for the short notice and any inconvenience this may cause.
+Thank you for your understanding.<br></br>
+Please be informed that, due to scheduled maintenance on <b>16 December 2026, from 16:00 to 18:00 CET</b>, users may experience temporary disruptions to services in the TED API <b>Preview environment</b>.
+Please inform your users if necessary.
+We apologise for any inconvenience and thank you for your understanding.
+
+ ## 15/12/2026 - Chiusura disservizio TeD
 Si riporta di seguito l'avviso ricevuto dal TeD alle ore 11.49 di oggi, 15 dicembre<br>
 We are pleased to confirm that the notice submission service has been fully restored as of 09:19:14 CET on 15 December 2026.
 The incident was caused by a database issue that prevented new submissions from being processed. This required additional time to clear before full functionality could be restored.
