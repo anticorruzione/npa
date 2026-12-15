@@ -13,6 +13,12 @@ pertanto, nelle segnalazioni non devono quindi essere inserite informazioni rise
 
 Qualora fosse necessario trasmettere informazioni riservate, dovranno essere utilizzati canali alternativi, previamente concordati con ANAC.
 
+## 15/12/2026 - Disservizio TeD
+Si riporta di seguito l'avviso ricevuto dal TeD alle ore 08.59 di oggi, 15 dicembre
+We are currently working on a fix for an issue that blocked the submission of notices starting around 11:23 CET on 14 Dec 2026. Our team aims to resolve this by this morning.
+Please inform your users as needed and we apologise for any inconvenience this may cause.
+We will keep you updated. Thank you for your understanding
+
 ## 27/11/2026 - Disservizio annunciato dal TeD sulle API di produzione
 Si riporta di seguito l'avviso ricevuto dal TeD alle ore 17.19 di oggi, 27 novembre
 We would like to inform you that urgent maintenance is scheduled for eNotices2 in the Production environment on Monday, 30 November 2026, from 07:00 to 09:00 CET.  As a result of this maintenance, the TED Publication API in Production may experience brief service disruptions during this period. Please inform your users accordingly. We apologise for the short notice and any inconvenience this may cause
