@@ -13,8 +13,15 @@ pertanto, nelle segnalazioni non devono quindi essere inserite informazioni rise
 
 Qualora fosse necessario trasmettere informazioni riservate, dovranno essere utilizzati canali alternativi, previamente concordati con ANAC.
 
+## 15/12/2026 - Chiusura disservizio TeD
+Si riporta di seguito l'avviso ricevuto dal TeD alle ore 11.49 di oggi, 15 dicembre<br>
+We are pleased to confirm that the notice submission service has been fully restored as of 09:19:14 CET on 15 December 2026.
+The incident was caused by a database issue that prevented new submissions from being processed. This required additional time to clear before full functionality could be restored.
+We sincerely apologise for any disruption this may have caused to your workflows.
+Please proceed with your submissions as usual. 
+
 ## 15/12/2026 - Disservizio TeD
-Si riporta di seguito l'avviso ricevuto dal TeD alle ore 08.59 di oggi, 15 dicembre
+Si riporta di seguito l'avviso ricevuto dal TeD alle ore 08.59 di oggi, 15 dicembre<br>
 We are currently working on a fix for an issue that blocked the submission of notices starting around 11:23 CET on 14 Dec 2026. Our team aims to resolve this by this morning.
 Please inform your users as needed and we apologise for any inconvenience this may cause.
 We will keep you updated. Thank you for your understanding
