@@ -13,6 +13,12 @@ pertanto, nelle segnalazioni non devono quindi essere inserite informazioni rise
 
 Qualora fosse necessario trasmettere informazioni riservate, dovranno essere utilizzati canali alternativi, previamente concordati con ANAC.
 
+## 22/12/2026 - Aggiornamento del certificato SSL dei servizi ANAC
+Il certificato SSL dei servizi ANAC verrà aggiornato mercoledì 23 dicembre 2026 in tutti gli ambienti (Qualificazione, Esercizio e Attestazione).
+Si precisa che la catena di certificazione del nuovo certificato è diversa rispetto a quella del certificato in scadenza.
+
+Il certificato aggiornato è disponibile [qui](https://github.com/anticorruzione/npa/tree/main/docs/certificato%20SSL)
+
 ## 15/12/2026 - Disservizi annunciati dal TeD sulle API di test e produzione
 Si riportano di seguito gli avvisi ricevuti dal TeD alle ore 17.23 di oggi, 15 dicembre<br>
 We would like to inform you that a maintenance is scheduled for TED Developer portal in the <b>Production environment</b> on <b>Thursday, 17 December 2026, from 07:00 to 09:00 CET</b>.
