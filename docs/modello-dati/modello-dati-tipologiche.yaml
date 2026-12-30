@@ -187,10 +187,6 @@ components:
       allOf: # estende lo schema dati di TipologicaSchemaType
         - $ref: "#/components/schemas/TipologicaSchemaType"
       description: Stato in cui si trova il Contratto - fare riferimento ai valori contenuti nel file [statoContratto.json](https://raw.githubusercontent.com/anticorruzione/npa/main/docs/modello-dati/tipologiche/statoContratto.json)
-    OggettoPrincipaleContrattoEnum:
-      allOf: # estende lo schema dati di TipologicaSchemaType
-        - $ref: "#/components/schemas/TipologicaSchemaType"
-      description: Oggetto principale del contratto - fare riferimento ai valori contenuti nel file [oggettoPrincipaleContratto.json](https://raw.githubusercontent.com/anticorruzione/npa/main/docs/modello-dati/tipologiche/oggettoPrincipaleContratto.json)
     OggettoContrattoEnum:
       allOf: # estende lo schema dati di TipologicaSchemaType
         - $ref: "#/components/schemas/TipologicaSchemaType"
