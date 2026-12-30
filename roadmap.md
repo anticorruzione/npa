@@ -91,12 +91,11 @@
 |84595|Reingegnerizzazione rettifiche|Aggiunta di una colonna extra su orchestratore che agisca da "semaforo" per consentire le rettifiche| 15/06/2026*<br>15/07/2026*<br>14/08/2026*<br> |||
 ||||                                               |||
 |58792|partecipante type - refactoring modello dati|refactoring del modello dati per la  gestione dei gruppi multilivello | /<br>/<br>/<br>                               |/||
-|62794|Modifica delle stazioni appaltanti coinvolte nella procedura|Funzionalità di inserimento, sostituzione, eliminazione di soggetti dall'elenco delle Stazioni Appaltanti| /<br>/<br>/<br>                               |/||
 ||||                                               |||
 |68715|introduzione eForm SDK 1.13|Aggiornamento del modello dati allo schema eForm SDK 1.13.3<br>(la pianificazione è stata aggiornata a seguito della disponibilità della versione SDK 1.13.3 - ora nuovo riferimento - e dello slittamento della data di fine vita della versione 1.12)| 25/05/2026<br>03/08/2026<br>30/09/2026<br>  |/||
 ||||                                               |||
 |77856|Tipologica tipoProcedura eliminare voce 99 - procedura di gara|Sarà chiusa la voce 99 della tipologica tipoProcedura| /<br>/<br>/<br>                               |||
-|58793|StazioneAppaltanteType - refactoring modello dati|Refactoring del modello dati della stazione appaltante per ottimizzazione della struttura e disambiguamento delle informazioni di delega e funzioni svolte| /<br>/<br>/<br>                               ||
+|58793<br>62794<br>114400|Refactoring Stazioni Appaltanti|Refactoring del modello dati della stazione appaltante per ottimizzazione della struttura e disambiguamento delle informazioni di delega e funzioni svolte.<br>Funzionalità di inserimento, sostituzione, eliminazione di soggetti dall'elenco delle Stazioni Appaltanti.<br>Introduzione di una regola DMN, applicata a tutte le schede che contengono la sezione Stazione Appaltante, che verifica la presenza di almeno una stazione appaltante titolare (campo saTitolare valorizzato a true). È in valutazione l'estensione del controllo all'unicità della stazione appaltante titolare.|30/12/2026<br>/<br>/<br>|||
 ||||                                               |||
 |96573|Scheda ID - revisione modello dati|Revisione del modello dati per consentire non solo la sovrascrittura del CUP ma anche la dissociazione|23/10/2026<br>10/12/2026<br>14/12/2026<br>||:white_check_mark:|
 |100672|Scheda ID - integrazione modello dati|Modifica scheda ID per integrazione dati CEL|23/10/2026<br>10/12/2026<br>14/12/2026<br>||:white_check_mark:|

@@ -1857,14 +1857,21 @@ Adeguate le regole di validazione DMN al nuovo formato dei campi temporali, in c
 * CL1.dmn (REG90, REG92, REG93), I1.dmn (REG57), SC1.dmn (REG77):
   * i confronti tra date, prima eseguiti direttamente sulle stringhe, sono ora effettuati su valori tipizzati tramite `date and time(...)`, garantendo l'ordinamento cronologico corretto a prescindere dall'offset. In SC1.dmn aggiunto inoltre il controllo di valorizzazione (null / stringa vuota) sul campo dataScadenza
 
+<details>
 <summary><h1>Note di rilascio del 20/10/2026</h1></summary>
 
 ### Orchestratore
 * ticket 114287:
 	* modificata la riga delle schede PL2_1, PL2_2, PL2_3:
 		* colonna versione: inserito il valore 1.0
+</details>
 
-<summary><h1>Note di rilascio del 23/10/2026 (solo documentazione)</h1></summary>
+<summary><h1>Note di rilascio del 23/10/2026 (DIG_PCP_24 - Scheda ID - Evoluzione per rimozione CUP e recupero dati I1)</h1></summary>
+
+**NOTA**
+* Pubblicazione contenuti su GitHub: 23/10/2026
+* Rilascio in Qualificazione: Come da Roadmap
+* Rilascio in Esercizio: Come da Roadmap
 
 ### Schede
 * ticket 96573:
@@ -1884,13 +1891,16 @@ Adeguate le regole di validazione DMN al nuovo formato dei campi temporali, in c
 * ticket 100672:
 	* ID.dmn: modificata la REG127, aggiunte la REG146, REG147, REG148
 
+<details>
 <summary><h1>Note di rilascio del 06/11/2026</h1></summary>
 
 ### Orchestratore
 * ticket 114365:
 	* modificata la riga della scheda S3:
 		* colonna schedaSuccessiva: rimossa la scheda NAG
+</details>
 
+<details>
 <summary><h1>Note di rilascio del 09/11/2026</h1></summary>
 
 ### Tipologiche
@@ -1900,7 +1910,9 @@ Adeguate le regole di validazione DMN al nuovo formato dei campi temporali, in c
 ### Regole
 * ticket 109514:
 	* A1_29.dmn,A1_30.dmn,A1_32.dmn,A1_33.dmn,A1_34.dmn,A1_35.dmn,A2_29.dmn,A2_30.dmn,A2_32.dmn,A2_33.dmn,A2_34.dmn,A2_35.dmn,A3_1.dmn,A3_2.dmn,A3_4.dmn,A3_5.dmn,A4_1.dmn,A4_2.dmn,A4_3.dmn,A4_4.dmn,A4_5.dmn,A4_6.dmn,A7_1_1.dmn,A7_1_2.dmn: modificate la sintassi e la descrizione della regola REG47
+</details>
 
+<details>
 <summary><h1>Note di rilascio del 13/11/2026</h1></summary>
 
 ### Orchestratore
@@ -1909,7 +1921,9 @@ Adeguate le regole di validazione DMN al nuovo formato dei campi temporali, in c
 		* colonna schedaSuccessiva: rimossa la scheda ANN
 	* modificata la riga della scheda ANN:
  		* colonna flussoAppartenenza: rimossi i flussi 72, 800
+</details>
 
+<details>
 <summary><h1>Note di rilascio del 17/11/2026</h1></summary>
 
 ### Specifiche di interfaccia
@@ -1917,3 +1931,37 @@ Adeguate le regole di validazione DMN al nuovo formato dei campi temporali, in c
 	* specifiche-servizi-appalto.yaml:
 		* modificato il summary dell'operazione /cancella-appalto
 		* modificata la descrizione dell'operazione /cancella-appalto
+</details>
+
+<summary><h1>Note di rilascio del 30/12/2026 (DIG_PCP_20 - Refactoring Stazioni Appaltanti)</h1></summary>
+
+**NOTA**
+* Pubblicazione contenuti su GitHub: 30/12/2026
+* Rilascio in Qualificazione: Come da Roadmap
+* Rilascio in Esercizio: Come da Roadmap
+
+### Schede
+* ticket 58793:
+	* modello-dati-schede-dati-comuni.yaml:
+		* modificato l'oggetto StazioneAppaltanteType: il campo funzioniSvolte diventa obbligatorio, con almeno un elemento
+
+### Tipologiche
+* ticket 58793:
+	* funzioniSvolte.json:
+		* chiuse le voci 1 "Solo aggiudicazione", 2 "Aggiudicazione e stipula del contratto", 3 "Aggiudicazione, stipula ed esecuzione del contratto", 4 "Proposta di aggiudicazione" (dataFine 30/09/2026)
+		* aggiunte le voci 1 "Pubblicazione", 2 "Affidamento", 3 "Stipula del contratto", 4 "Esecuzione del contratto", valide dal 01/10/2026
+* ticket 62794:
+	* errori.json: inseriti i messaggi di errore ERR167, ERR168, ERR169, ERR170, ERR171, ERR172, ERR173, ERR174, ERR175, ERR176, ERR177, ERR178, ERR179 per i servizi del contesto gestioneSA
+	* esitoOperazione.json: aggiunte le voci SA_INSERITE, SA_N_INSERITE, SA_MODIFICATE, SA_N_MODIFICATE, SA_CANCELLATE, SA_N_CANCELLATE
+	* tipoOperazione.json: aggiunte le voci SA_INSERISCI, SA_MODIFICA, SA_CANCELLA
+
+### Specifiche di interfaccia
+* ticket 62794:
+	* specifiche-servizi-appalto.yaml:
+		* aggiunto il tag gestioneSA per la gestione delle stazioni appaltanti associate a un appalto o a un piano
+		* aggiunte le operazioni idConsultaSA (POST /consulta-sa), idModificaSA (POST /modifica-sa), idAggiungiSA (POST /aggiungi-sa), idCancellaSA (POST /cancella-sa)
+		* aggiunti gli oggetti ConsultaSARequest, GestoreSARequest, SAType, GestoreSATipologicaType, StazioneAppaltanteGestoreSAType, ConsultaSAResponse, GestoreSAErrorResponse
+		* modificato l'oggetto SAType: il campo funzioniSvolte diventa obbligatorio, con almeno un elemento
+	* documento-specifiche-servizi-npa.md:
+		* paragrafo 4.5: aggiunti alla tabella Servizi e ruoli i servizi del contesto gestioneSA
+		* inserito il capitolo Contesto gestioneSA

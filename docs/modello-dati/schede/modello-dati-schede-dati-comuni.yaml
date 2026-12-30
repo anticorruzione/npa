@@ -403,7 +403,7 @@ components:
       description: Stazione Appaltante e ruoli ricoperti nell'appalto
       type: object
       additionalProperties: false
-      required: [codiceFiscale,codiceAusa,codiceCentroCosto,saTitolare]
+      required: [codiceFiscale,codiceAusa,codiceCentroCosto,saTitolare,funzioniSvolte]
       properties:
         codiceFiscale:
           description: Codice fiscale della S.A.
@@ -416,6 +416,7 @@ components:
           type: string
         funzioniSvolte:
           type: array
+          minItems: 1
           items:
             $ref: '#/components/schemas/FunzioniDelegateEnum'          
         saTitolare:
