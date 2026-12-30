@@ -162,6 +162,18 @@ satisfies count(aggiudicazione.partecipanti)&gt;1 and (every partecipante in agg
           <text>"{\"idTipologica\":\"errori\",\"codice\":\"REG112\"}"</text>
         </outputEntry>
       </rule>
+      <rule id="DecisionRule_A3_6_REG156">
+        <description>REG156: deve essere presente almeno una stazione appaltante titolare</description>
+        <inputEntry id="UnaryTests_A3_6_REG156_1">
+          <text>is defined(stazioniAppaltanti) and not(some stazioneAppaltante in stazioniAppaltanti satisfies stazioneAppaltante.saTitolare = true)</text>
+        </inputEntry>
+        <inputEntry id="UnaryTests_A3_6_REG156_2">
+          <text></text>
+        </inputEntry>
+        <outputEntry id="LiteralExpression_A3_6_REG156">
+          <text>"{\"idTipologica\":\"errori\",\"codice\":\"REG156\"}"</text>
+        </outputEntry>
+      </rule>
     </decisionTable>
   </decision>
   <inputData id="InputData_0k6u5e5" name="appalto" />

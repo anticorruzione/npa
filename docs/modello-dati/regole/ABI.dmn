@@ -138,6 +138,21 @@ satisfies aggiudicazione.datiBase.oggettoContratto.codice = "works"</text>
           <text>"{\"idTipologica\":\"errori\",\"codice\":\"REG132\"}"</text>
         </outputEntry>
       </rule>
+      <rule id="DecisionRule_ABI_REG156">
+        <description>REG156: deve essere presente almeno una stazione appaltante titolare</description>
+        <inputEntry id="UnaryTests_ABI_REG156_1">
+          <text></text>
+        </inputEntry>
+        <inputEntry id="UnaryTests_ABI_REG156_2">
+          <text></text>
+        </inputEntry>
+        <inputEntry id="UnaryTests_ABI_REG156_3">
+          <text>is defined(stazioniAppaltanti) and not(some stazioneAppaltante in stazioniAppaltanti satisfies stazioneAppaltante.saTitolare = true)</text>
+        </inputEntry>
+        <outputEntry id="LiteralExpression_ABI_REG156">
+          <text>"{\"idTipologica\":\"errori\",\"codice\":\"REG156\"}"</text>
+        </outputEntry>
+      </rule>
     </decisionTable>
   </decision>
   <inputData id="InputData_0k6u5e5" name="appalto" />

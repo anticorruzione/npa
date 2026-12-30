@@ -265,6 +265,18 @@ satisfies ((lotto.datiBase.oggettoContratto.codice != "services" or lotto.datiBa
           <text>"{\"idTipologica\":\"errori\",\"codice\":\"REG122\"}"</text>
         </outputEntry>
       </rule>
+      <rule id="DecisionRule_P7_1_2_REG156">
+        <description>REG156: deve essere presente almeno una stazione appaltante titolare</description>
+        <inputEntry id="UnaryTests_P7_1_2_REG156_1">
+          <text>is defined(stazioniAppaltanti) and not(some stazioneAppaltante in stazioniAppaltanti satisfies stazioneAppaltante.saTitolare = true)</text>
+        </inputEntry>
+        <inputEntry id="UnaryTests_P7_1_2_REG156_2">
+          <text></text>
+        </inputEntry>
+        <outputEntry id="LiteralExpression_P7_1_2_REG156">
+          <text>"{\"idTipologica\":\"errori\",\"codice\":\"REG156\"}"</text>
+        </outputEntry>
+      </rule>
     </decisionTable>
   </decision>
   <inputData id="InputData_09c4xl3" name="lotti" />

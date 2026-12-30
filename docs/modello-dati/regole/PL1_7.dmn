@@ -85,6 +85,18 @@ satisfies lotto.datiBaseTerminiInvio.scadenzaPresentazioneInvito != null and lot
         <outputEntry id="LiteralExpression_01bit43">
           <text>"{\"idTipologica\":\"errori\",\"codice\":\"REG106\"}"</text>
         </outputEntry>
+      </rule>
+      <rule id="DecisionRule_PL1_7_REG156">
+        <description>REG156: deve essere presente almeno una stazione appaltante titolare</description>
+        <inputEntry id="UnaryTests_PL1_7_REG156_1">
+          <text>is defined(stazioniAppaltanti) and not(some stazioneAppaltante in stazioniAppaltanti satisfies stazioneAppaltante.saTitolare = true)</text>
+        </inputEntry>
+        <inputEntry id="UnaryTests_PL1_7_REG156_2">
+          <text></text>
+        </inputEntry>
+        <outputEntry id="LiteralExpression_PL1_7_REG156">
+          <text>"{\"idTipologica\":\"errori\",\"codice\":\"REG156\"}"</text>
+        </outputEntry>
       </rule>	  
     </decisionTable>
   </decision>

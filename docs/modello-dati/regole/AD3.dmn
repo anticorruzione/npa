@@ -344,6 +344,18 @@ satisfies aggiudicazione.datiBase.oggettoContratto.codice != "works" and aggiudi
           <text>"{\"idTipologica\":\"errori\",\"codice\":\"REG145\"}"</text>
         </outputEntry>
       </rule>
+      <rule id="DecisionRule_AD3_REG156">
+        <description>REG156: deve essere presente almeno una stazione appaltante titolare</description>
+        <inputEntry id="UnaryTests_AD3_REG156_1">
+          <text>is defined(stazioniAppaltanti) and not(some stazioneAppaltante in stazioniAppaltanti satisfies stazioneAppaltante.saTitolare = true)</text>
+        </inputEntry>
+        <inputEntry id="UnaryTests_AD3_REG156_2">
+          <text></text>
+        </inputEntry>
+        <outputEntry id="LiteralExpression_AD3_REG156">
+          <text>"{\"idTipologica\":\"errori\",\"codice\":\"REG156\"}"</text>
+        </outputEntry>
+      </rule>
     </decisionTable>
   </decision>
   <dmndi:DMNDI>

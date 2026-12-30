@@ -382,6 +382,18 @@ satisfies ((aggiudicazione.datiBase.oggettoContratto.codice != "services" or (so
           <text>"{\"idTipologica\":\"errori\",\"codice\":\"REG136\"}"</text>
         </outputEntry>
       </rule>
+      <rule id="DecisionRule_AD2_25_REG156">
+        <description>REG156: deve essere presente almeno una stazione appaltante titolare</description>
+        <inputEntry id="UnaryTests_AD2_25_REG156_1">
+          <text>is defined(stazioniAppaltanti) and not(some stazioneAppaltante in stazioniAppaltanti satisfies stazioneAppaltante.saTitolare = true)</text>
+        </inputEntry>
+        <inputEntry id="UnaryTests_AD2_25_REG156_2">
+          <text></text>
+        </inputEntry>
+        <outputEntry id="LiteralExpression_AD2_25_REG156">
+          <text>"{\"idTipologica\":\"errori\",\"codice\":\"REG156\"}"</text>
+        </outputEntry>
+      </rule>
     </decisionTable>
   </decision>
   <dmndi:DMNDI>

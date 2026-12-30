@@ -2974,6 +2974,15 @@
     "dataFine":null
 },
 {
+    "codice":"REG156",
+    "descrizione": {
+		"it": "Deve essere presente almeno una stazione appaltante titolare.",
+		"en": "Deve essere presente almeno una stazione appaltante titolare."
+	},
+    "dataInizio":null,
+    "dataFine":null
+},
+{
     "codice":"AUT01",
     "descrizione": {
         "it": "l'utente non è presente tra le stazioni appaltanti",

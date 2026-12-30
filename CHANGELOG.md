@@ -1954,6 +1954,12 @@ Adeguate le regole di validazione DMN al nuovo formato dei campi temporali, in c
 	* errori.json: inseriti i messaggi di errore ERR167, ERR168, ERR169, ERR170, ERR171, ERR172, ERR173, ERR174, ERR175, ERR176, ERR177, ERR178, ERR179 per i servizi del contesto gestioneSA
 	* esitoOperazione.json: aggiunte le voci SA_INSERITE, SA_N_INSERITE, SA_MODIFICATE, SA_N_MODIFICATE, SA_CANCELLATE, SA_N_CANCELLATE
 	* tipoOperazione.json: aggiunte le voci SA_INSERISCI, SA_MODIFICA, SA_CANCELLA
+* ticket 114400:
+	* errori.json: inserito il messaggio di errore REG156 per la verifica della presenza di almeno una stazione appaltante titolare
+
+### Regole
+* ticket 114400:
+	* A3_6.dmn, ABI.dmn, AD1_25.dmn, AD1_26.dmn, AD1_27.dmn, AD1_28.dmn, AD2_25.dmn, AD2_26.dmn, AD2_27.dmn, AD2_28.dmn, AD3.dmn, AD4.dmn, AD5.dmn, AOC.dmn, AVR.dmn, ISDA1.dmn, ISDA2.dmn, P1_10.dmn, P1_11.dmn, P1_12.dmn, P1_13.dmn, P1_14.dmn, P1_15_2.dmn, P1_16.dmn, P1_17.dmn, P1_18.dmn, P1_19.dmn, P1_20.dmn, P1_21.dmn, P1_23.dmn, P1_24.dmn, P2_10.dmn, P2_11.dmn, P2_12.dmn, P2_13.dmn, P2_14.dmn, P2_16.dmn, P2_17.dmn, P2_18.dmn, P2_19.dmn, P2_20.dmn, P2_21.dmn, P2_23.dmn, P2_24.dmn, P3_1.dmn, P3_2.dmn, P3_3.dmn, P3_4.dmn, P3_5.dmn, P4_1.dmn, P4_2.dmn, P4_3.dmn, P4_4.dmn, P4_5.dmn, P4_6.dmn, P5.dmn, P6_1.dmn, P6_2.dmn, P7_1_1.dmn, P7_1_2.dmn, P7_1_3.dmn, P7_2.dmn, P7_3.dmn, P8.dmn, PL1_1.dmn, PL1_2.dmn, PL1_3.dmn, PL1_4.dmn, PL1_5.dmn, PL1_6.dmn, PL1_7.dmn, PL1_8.dmn, PL1_9.dmn, PL2_1.dmn, PL2_2.dmn, PL2_3.dmn, PL2_7.dmn, PL2_8.dmn, PL2_9.dmn: aggiunta la regola REG156, che verifica la presenza nella lista stazioniAppaltanti di almeno una stazione appaltante titolare (saTitolare valorizzato a true)
 
 ### Specifiche di interfaccia
 * ticket 62794:
@@ -1965,3 +1971,4 @@ Adeguate le regole di validazione DMN al nuovo formato dei campi temporali, in c
 	* documento-specifiche-servizi-npa.md:
 		* paragrafo 4.5: aggiunti alla tabella Servizi e ruoli i servizi del contesto gestioneSA
 		* inserito il capitolo Contesto gestioneSA
+
